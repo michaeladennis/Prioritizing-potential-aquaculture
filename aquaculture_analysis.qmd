@@ -166,7 +166,8 @@ oyster <- tm_basemap("Esri.OceanBasemap") + # basemap
   tm_polygons(
     fill = "area",
     fill_alpha = 0.7,
-    fill.scale = tm_scale_continuous(values = "brewer.yl_gn_bu"),
+    fill.scale = tm_scale_intervals(values = "brewer.yl_gn",
+                                breaks = c(0, 1000, 2000, 3000, 4000, 5000)),
     # fill by suitable area scale
     fill.legend = tm_legend(
       title = "Total suitable area (km^2)"
@@ -186,7 +187,7 @@ oyster <- tm_basemap("Esri.OceanBasemap") + # basemap
     )
   )
 oyster
-tmap_save(oyster, "../output/Oyster.png", width = 1000, height = 750, dpi = 300)
+tmap_save(oyster, "output/Oyster.png", width = 7, height = 8, units = "in", dpi = 300)
 ```
 
 #### Interpretation:
@@ -274,7 +275,8 @@ map <- tm_basemap("Esri.OceanBasemap") +
   tm_polygons(
     fill = "area",
     fill_alpha = 0.7,
-    fill.scale = tm_scale_continuous(values = "brewer.yl_gn_bu"),
+    fill.scale = tm_scale_intervals(values = "brewer.yl_gn",
+                                breaks = c(0, 1000, 2000, 3000, 4000, 5000)),
     fill.legend = tm_legend(
       title = "Total suitable area (km^2)"
     )
@@ -305,7 +307,7 @@ return(map)
 #| fig-height: 8
 oysters_from_func <- suitable_eez_map("Oysters", 11, 30, 0, 70)
 oysters_from_func
-tmap_save(oysters_from_func, "output/Oyster.png", width = 1000, height = 750, dpi = 300)
+tmap_save(oysters_from_func, "output/Oyster.png",  width = 7, height = 8, units = "in", dpi = 300)
  ```
 
 
@@ -316,7 +318,7 @@ tmap_save(oysters_from_func, "output/Oyster.png", width = 1000, height = 750, dp
 #| fig-height: 8
 shrimp <- suitable_eez_map("California Shrimp", 8, 20, 5, 50)
 shrimp 
-tmap_save(shrimp, "output/Shrimp.png", width = 1000, height = 750, dpi = 300)
+tmap_save(shrimp, "output/Shrimp.png",  width = 7, height = 8, units = "in", dpi = 300)
 ```
 
 #### Interpretation:
