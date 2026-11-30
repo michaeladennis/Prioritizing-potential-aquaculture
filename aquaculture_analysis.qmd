@@ -35,13 +35,15 @@ set_theme(theme_bw())
 
 eez <- read_sf(here("data", "wc_regions_clean.shp"))
 
-depth <- rast(here("data", "depth.tif"))           
+depth <- rast(here("data", "depth.tif"))
 
 
-# stack the rasters in the call for the data 
-sst <- rast(list.files(here("data"), 
-pattern = "average_annual_sst", full.names = TRUE))
-
+# stack the rasters in the call for the data
+sst <- rast(list.files(
+  here("data"),
+  pattern = "average_annual_sst",
+  full.names = TRUE
+))
 ```
 
 
@@ -113,8 +115,7 @@ depth_rcl <- terra::classify(depth_resampled, rcl = rcl_dep)
 ```{r}
 # reclassify for suitable area
 # Define a reclassification matrix
-rcl_sst <- matrix(c(-Inf, 11, 0, 11, 30, 1, 30, Inf, 0),
- ncol = 3, byrow = TRUE)
+rcl_sst <- matrix(c(-Inf, 11, 0, 11, 30, 1, 30, Inf, 0), ncol = 3, byrow = TRUE)
 
 # Apply the matrix to reclassify the raster, making all cells 0 or 1
 sst_rcl <- terra::classify(sst_c, rcl = rcl_sst)
@@ -129,7 +130,7 @@ combined <- c(sst_rcl, depth_rcl)
 # find suitable locations with lapp
 # multiply both of the reclassified
 
-# Stack them, then apply a multiplication 
+# Stack them, then apply a multiplication
 # function of the two rasters as arguments
 suitable <- lapp(combined, fun = function(sst_rcl, depth_rcl) {
   sst_rcl * depth_rcl
@@ -160,7 +161,7 @@ eez_zones <- left_join(eez, zone, by = "rgn_id") |>
   arrange(desc(area)) # largest suitable area first
 
 # map it
-tm_basemap("Esri.OceanBasemap") + # basemap
+oyster <- tm_basemap("Esri.OceanBasemap") + # basemap
   tm_shape(eez_zones) + # outline the economic zones
   tm_polygons(
     fill = "area",
@@ -184,6 +185,8 @@ tm_basemap("Esri.OceanBasemap") + # basemap
       "bottom"
     )
   )
+oyster
+tmap_save(oyster, "../output/Oyster.png", width = 1000, height = 750, dpi = 300)
 ```
 
 #### Interpretation:
@@ -292,6 +295,7 @@ map <- tm_basemap("Esri.OceanBasemap") +
 
   # Return
 return(map)
+
 }
  ```
 
@@ -299,7 +303,9 @@ return(map)
  ```{r}
 #| fig-width: 7
 #| fig-height: 8
- suitable_eez_map("Oysters", 11, 30, 0, 70)
+oysters_from_func <- suitable_eez_map("Oysters", 11, 30, 0, 70)
+oysters_from_func
+tmap_save(oysters_from_func, "output/Oyster.png", width = 1000, height = 750, dpi = 300)
  ```
 
 
@@ -308,7 +314,9 @@ return(map)
 ```{r}
 #| fig-width: 7
 #| fig-height: 8
-suitable_eez_map("California Shrimp", 8, 20, 5, 50)
+shrimp <- suitable_eez_map("California Shrimp", 8, 20, 5, 50)
+shrimp 
+tmap_save(shrimp, "output/Shrimp.png", width = 1000, height = 750, dpi = 300)
 ```
 
 #### Interpretation:

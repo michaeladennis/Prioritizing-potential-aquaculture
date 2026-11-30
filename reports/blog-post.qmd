@@ -8,17 +8,17 @@ As global populations and food demand increase, we near an exhaustion point wher
 
 ### Data
 The necessary data can be accessed as follows:
-- EEZ data coun be found at [Marineregions.org](https://www.marineregions.org/eez.php)
-EEZs are maritime boundaries to separate sections of the ocean without the abstractness of using only the names of waters (e.g. the Caspian Sea, the Pacific ocean).
-- Bathymetry data can be found at [GEBCO.net](https://www.gebco.net/data_and_products/gridded_bathymetry_data/#area)
-General Bathymetric Chart of the Oceans (GEBCO) provides that data characterizes the depth of the ocean.
-- Sea Surface Temperature (SST) data can be found on the [NOAA website](https://coralreefwatch.noaa.gov/product/5km/index_5km_ssta.php)
-Sea surface temeprature data came from the National Oceanographic and Atmospheric Association (NOAA) Coral Reef Watch where global SST is recorded using remotely sensed data.
+
+- EEZ data can be found at [Marineregions.org](https://www.marineregions.org/eez.php) EEZs are maritime boundaries to separate sections of the ocean without the abstractness of using only the names of waters (e.g. the Caspian Sea, the Pacific ocean).
+- Bathymetry data can be found at [GEBCO.net](https://www.gebco.net/data_and_products/gridded_bathymetry_data/#area) General Bathymetric Chart of the Oceans (GEBCO) provides that data characterizes the depth of the ocean.
+- Sea Surface Temperature (SST) data can be found on the [National Oceanographic and Atmospheric Association (NOAA) website](https://coralreefwatch.noaa.gov/product/5km/index_5km_ssta.php). Sea surface temeprature data came from the NOAA Coral Reef Watch where global SST is recorded using remotely sensed data.
 
 ### Analyses
 To perform th
 
 ### Results
+![Oyster Suitable Habitats](../output/Oyster.png)
+![Shrimp Suitable Habitats](../output/Shrimp.png)
 
 
 ### Conclusions and next steps
