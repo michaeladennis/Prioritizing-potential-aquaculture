@@ -1,0 +1,36 @@
+# Prioritizing Aquaculture
+This analysis serves to determine ideal regions of marine aquaculture for various species off the coast of California based on geophysical factors as well as maritime boundaries. 
+
+## Which Exclusive Economic Zones (EEZ) on the West Coast of the US are best suited to developing marine aquaculture for several species of oyster?
+
+### Background
+As global populations and food demand increase, we near an exhaustion point where arable land can no longer sustain human sustenance needs (Röös et al., 2017). With heightening pressures, many suggest turning to aquaculture as an alternative to livestock. Gentry et al. found that global seafood demand could be met with less than 1% of the global ocean area, while considering various limiting factors. California, as a hub for marine biodiversity, is a vital region to investigate when assessing which areas to potentially prioritize for aquaculture.  
+
+### Data
+The necessary data can be accessed as follows:
+- EEZ data coun be found at [Marineregions.org](https://www.marineregions.org/eez.php)
+EEZs are maritime boundaries to separate sections of the ocean without the abstractness of using only the names of waters (e.g. the Caspian Sea, the Pacific ocean).
+- Bathymetry data can be found at [GEBCO.net](https://www.gebco.net/data_and_products/gridded_bathymetry_data/#area)
+General Bathymetric Chart of the Oceans (GEBCO) provides that data characterizes the depth of the ocean.
+- Sea Surface Temperature (SST) data can be found on the [NOAA website](https://coralreefwatch.noaa.gov/product/5km/index_5km_ssta.php)
+Sea surface temeprature data came from the National Oceanographic and Atmospheric Association (NOAA) Coral Reef Watch where global SST is recorded using remotely sensed data.
+
+### Analyses
+To perform th
+
+### Results
+
+
+### Conclusions and next steps
+
+
+
+# References
+1. Röös, E., Bajželj, B., Smith, P., Patel, M., Little, D., & Garnett, T. (2017). Greedy or needy? Land use and climate impacts of food in 2050 under different livestock futures. Global Environmental Change, 47, 1-12. https://doi.org/10.1016/j.gloenvcha.2017.09.001
+2. Gentry, R.R., Froehlich, H.E., Grimm, D. et al. Mapping the global potential for marine aquaculture. Nat Ecol Evol 1, 1317–1324 (2017). https://doi.org/10.1038/s41559-017-0257-9 
+3. “Marine Regions.” Www.Marineregions.Org, https://www.marineregions.org/eez.php. Accessed 5 Nov. 2026.
+4. “NOAA Coral Reef Watch Daily Global 5Km Satellite Coral Bleaching Heat Stress SST Anomaly Product (Version 3.1).” Coralreefwatch.Noaa.Gov, https://coralreefwatch.noaa.gov/product/5km/index_5km_ssta.php. Accessed 5 Nov. 2026.
+5. “Gridded Bathymetry Data (General Bathymetric Chart of the Oceans)..” Gebco, https://www.gebco.net/data_and_products/gridded_bathymetry_data/. Accessed 5 Nov. 2026.
+6.  “Search SeaLifeBase.” Www.Sealifebase.Ca, https://www.sealifebase.ca. Accessed 5 Nov. 2026.
+
+

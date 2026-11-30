@@ -47,7 +47,7 @@ pattern = "average_annual_sst", full.names = TRUE))
 
 ```{r}
 # use project because sst is a raster to make the CRSs match
-sst <- project(sst, crs(depth))
+depth <- project(depth, crs(sst))
 eez <- st_transform(eez, crs(depth))
 
 # Check crs
@@ -187,7 +187,7 @@ tm_basemap("Esri.OceanBasemap") + # basemap
 ```
 
 #### Interpretation:
-In this map we can see the suitable habitat areas for the oyster, which live in zones with depths ranging 0-70 m below sea level and temperatures ranging 11-30º C ([SeaLifeBase](https://www.sealifebase.ca/search.php)). In the map we can see that the region with the most suitable habitat area is in the Southern California region, where suitable area is around 4,000 km². This is likely due to more suitable temperatures in warmer conditions in Southern California, as compared to Northern California. 
+In this map we can see the suitable habitat areas for the oyster, which live in zones with depths ranging 0-70 m below sea level and temperatures ranging 11-30º C ([SeaLifeBase](https://www.sealifebase.ca/search.php)). In the map we can see that the region with the most suitable habitat area is in the Southern California region, where suitable area is around 4,000 km². This is likely due to more suitable temperatures in warmer conditions in Southern California. 
 
 
 ## Determine the most suitable EEZ
@@ -325,3 +325,5 @@ In this map we can see the suitable habitat areas for the California Shrimp, whi
 
  “Marine Regions.” Www.Marineregions.Org, https://www.marineregions.org/eez.php. Accessed 5 Nov. 2026.
 
+## Resubmission comments: 
+I updated the projection process and projected depth to match the CRS of eez so that my analysis accurately reflects the correct projections. I also tweaked my analysis so that it better describes the spatial distribution patterns of the Oysters. 
